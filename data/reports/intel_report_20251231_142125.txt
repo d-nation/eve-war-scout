@@ -1,0 +1,232 @@
+================================================================================
+EVE WAR SCOUT - INTELLIGENCE REPORT
+Generated: 2025-12-31 14:21:25
+================================================================================
+
+SUMMARY
+--------------------------------------------------------------------------------
+Total Sightings:      25
+Unique Pilots:        25
+Corporations:         24
+Alliances:            8
+
+
+ALLIANCE RANKINGS (by sightings)
+================================================================================
+
+1. [ALLIANCE] Ivy League
+   Sightings:      1
+   Unique Pilots:  1
+   Corporations:   1
+   Top Systems:    Jita (1)
+   Ships Seen:     Tayra (1)
+
+2. [ALLIANCE] Great Wildlands Conservation Society
+   Sightings:      1
+   Unique Pilots:  1
+   Corporations:   1
+   Top Systems:    Jita (1)
+   Ships Seen:     Prowler (1)
+
+3. [ALLIANCE] Missile Militia
+   Sightings:      1
+   Unique Pilots:  1
+   Corporations:   1
+   Top Systems:    Jita (1)
+   Ships Seen:     Osprey Navy Issue (1)
+
+4. [ALLIANCE] 2105
+   Sightings:      1
+   Unique Pilots:  1
+   Corporations:   1
+   Top Systems:    Jita (1)
+   Ships Seen:      (1)
+
+5. [ALLIANCE] 965
+   Sightings:      1
+   Unique Pilots:  1
+   Corporations:   1
+   Top Systems:    Jita (1)
+   Ships Seen:     The Initiative. (1)
+
+6. [ALLIANCE] 10
+   Sightings:      1
+   Unique Pilots:  1
+   Corporations:   1
+   Top Systems:    Jita (1)
+   Ships Seen:      (1)
+
+7. [ALLIANCE] 68
+   Sightings:      1
+   Unique Pilots:  1
+   Corporations:   1
+   Top Systems:    Jita (1)
+   Ships Seen:     Fraternity Auxiliary (1)
+
+8. [ALLIANCE] 46
+   Sightings:      1
+   Unique Pilots:  1
+   Corporations:   1
+   Top Systems:    Jita (1)
+   Ships Seen:      (1)
+
+
+CORPORATION RANKINGS (by sightings)
+================================================================================
+
+1. [CORP] Opus Dei.
+   Sightings:      2
+   Unique Pilots:  2
+   Top Systems:    Jita (2)
+   Ships Seen:     Skiff (1), Vargur (1)
+
+2. [CORP] THE AVALON PROJECT
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Obelisk (1)
+
+3. [CORP] Wildfire Space Mining Corp
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Praxis (1)
+
+4. [CORP] United Nations of Earth
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Armageddon (1)
+
+5. [CORP] StellarExpress Inc
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Obelisk (1)
+
+6. [CORP] Adomentes Ovezet
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Charon (1)
+
+7. [CORP] Space-zombies
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Praxis (1)
+
+8. [CORP] Toeks delivery service
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Ark (1)
+
+9. [CORP] United Federation of Farmers
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Obelisk (1)
+
+10. [CORP] Emperor's Medical Corporation
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Machariel (1)
+
+11. [CORP] HIGH SEC MINING CORP
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Badger (1)
+
+12. [CORP] Warrior of The Ten Rings
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Epithal (1)
+
+13. [CORP] ZbangBangHeereeeewego
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Occator (1)
+
+14. [CORP] Lexan's
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Orca (1)
+
+15. [CORP] Show Must Goat On
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Charon (1)
+
+16. [CORP] EVE University
+   Alliance:       Ivy League
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Tayra (1)
+
+17. [CORP] Axolotl Negro
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Phantasm (1)
+
+18. [CORP] Forge of Chaos
+   Alliance:       Great Wildlands Conservation Society
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Prowler (1)
+
+19. [CORP] Nova Prospect Enterprises
+   Alliance:       Missile Militia
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Osprey Navy Issue (1)
+
+20. [CORP] Pandemic Horde High Sec Division
+   Alliance:       2105
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:      (1)
+
+21. [CORP] United Mining and Hauling Inc
+   Alliance:       965
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     The Initiative. (1)
+
+22. [CORP] Nuclear Dream...
+   Alliance:       10
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:      (1)
+
+23. [CORP] ChuangShi Industry
+   Alliance:       68
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Fraternity Auxiliary (1)
+
+24. [CORP] Quantum Reaction.
+   Alliance:       46
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:      (1)
+
+
+================================================================================
+END OF REPORT
+================================================================================

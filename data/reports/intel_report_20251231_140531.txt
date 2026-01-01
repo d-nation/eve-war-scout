@@ -1,0 +1,62 @@
+================================================================================
+EVE WAR SCOUT - INTELLIGENCE REPORT
+Generated: 2025-12-31 14:05:31
+================================================================================
+
+SUMMARY
+--------------------------------------------------------------------------------
+Total Sightings:      8
+Unique Pilots:        8
+Corporations:         7
+Alliances:            0
+
+
+CORPORATION RANKINGS (by sightings)
+================================================================================
+
+1. Opus Dei.
+   Sightings:      2
+   Unique Pilots:  2
+   Top Systems:    Jita (2)
+   Ships Seen:     Skiff (1), Vargur (1)
+
+2. THE AVALON PROJECT
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Obelisk (1)
+
+3. Wildfire Space Mining Corp
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Praxis (1)
+
+4. United Nations of Earth
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Armageddon (1)
+
+5. StellarExpress Inc
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Obelisk (1)
+
+6. Adomentes Ovezet
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Charon (1)
+
+7. Space-zombies
+   Sightings:      1
+   Unique Pilots:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Praxis (1)
+
+
+================================================================================
+END OF REPORT
+================================================================================

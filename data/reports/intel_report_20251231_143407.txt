@@ -1,0 +1,118 @@
+================================================================================
+EVE WAR SCOUT - INTELLIGENCE REPORT
+Generated: 2025-12-31 14:34:07
+================================================================================
+
+SUMMARY
+--------------------------------------------------------------------------------
+Total Sightings:      10
+Unique Pilots:        10
+Corporations:         10
+Alliances:            3
+
+
+ALLIANCE RANKINGS (by sightings)
+================================================================================
+
+1. [ALLIANCE] Regnum Astera HSD
+   Sightings:      1
+   Unique Pilots:  1
+   Corporations:   1
+   Top Systems:    Jita (1)
+   Ships Seen:     Gila (1)
+
+2. [ALLIANCE] Principality of Soliara
+   Sightings:      1
+   Unique Pilots:  1
+   Corporations:   1
+   Top Systems:    Jita (1)
+   Ships Seen:     Prowler (1)
+
+3. [ALLIANCE] Reckless Empire
+   Sightings:      1
+   Unique Pilots:  1
+   Corporations:   1
+   Top Systems:    Jita (1)
+   Ships Seen:     Torrent (1)
+
+
+CORPORATION RANKINGS (by sightings)
+================================================================================
+
+1. [CORP] The UnderDog Minning Corp
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Members:   8
+   Top Systems:    Jita (1)
+   Ships Seen:     Bustard (1)
+
+2. [CORP] Capsuleer Training Academy.
+   Alliance:       Regnum Astera HSD
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Members:   38
+   Top Systems:    Jita (1)
+   Ships Seen:     Gila (1)
+
+3. [CORP] StellarExpress Inc
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Members:   2
+   Top Systems:    Jita (1)
+   Ships Seen:     Obelisk (1)
+
+4. [CORP] Emperor's Medical Corporation
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Members:   1076
+   Top Systems:    Jita (1)
+   Ships Seen:     Machariel (1)
+
+5. [CORP] Knights of Soliara
+   Alliance:       Principality of Soliara
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Members:   664
+   Top Systems:    Jita (1)
+   Ships Seen:     Prowler (1)
+
+6. [CORP] Israel Goldiamond's Trading Establishment
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Members:   7
+   Top Systems:    Jita (1)
+   Ships Seen:     Nomad (1)
+
+7. [CORP] ZbangBangHeereeeewego
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Members:   7
+   Top Systems:    Jita (1)
+   Ships Seen:     Nomad (1)
+
+8. [CORP] United Caldari Industries
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Members:   3
+   Top Systems:    Jita (1)
+   Ships Seen:     Providence (1)
+
+9. [CORP] Cold Steel S.L.
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Members:   6
+   Top Systems:    Jita (1)
+   Ships Seen:     Mammoth (1)
+
+10. [CORP] Vilianas Industry
+   Alliance:       Reckless Empire
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Members:   3
+   Top Systems:    Jita (1)
+   Ships Seen:     Torrent (1)
+
+
+================================================================================
+END OF REPORT
+================================================================================

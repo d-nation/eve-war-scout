@@ -1,0 +1,24 @@
+# Eve War Scout - Python Dependencies
+
+# Screenshot capture
+mss==9.0.1
+
+# Image processing and OCR
+Pillow==10.4.0
+pytesseract==0.3.13
+numpy>=1.24.0
+opencv-python>=4.8.0
+
+# HTTP client for ESI API
+requests==2.32.3
+
+# Fuzzy string matching for ship names
+fuzzywuzzy==0.18.0
+python-Levenshtein==0.25.1
+
+# Build tools (optional, for creating standalone executable)
+pyinstaller==6.3.0
+
+# Note: tkinter is included in Python standard library
+# Note: Tesseract OCR must be installed separately on your system
+#   - See INSTALL_TESSERACT.md for installation instructions

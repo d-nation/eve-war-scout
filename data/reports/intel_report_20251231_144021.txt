@@ -1,0 +1,97 @@
+================================================================================
+EVE WAR SCOUT - INTELLIGENCE REPORT
+Generated: 2025-12-31 14:40:21
+================================================================================
+
+SUMMARY
+--------------------------------------------------------------------------------
+Total Sightings:      8
+Unique Pilots:        8
+Corporations:         7
+Alliances:            3
+
+
+ALLIANCE RANKINGS (by sightings)
+================================================================================
+
+1. [ALLIANCE] UA Fleets
+   Sightings:      1
+   Unique Pilots:  1
+   Corps Sighted:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Orthrus (1)
+
+2. [ALLIANCE] Absolute Glory
+   Sightings:      1
+   Unique Pilots:  1
+   Corps Sighted:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Dominix (1)
+
+3. [ALLIANCE] Hisec Miners
+   Sightings:      1
+   Unique Pilots:  1
+   Corps Sighted:  1
+   Top Systems:    Jita (1)
+   Ships Seen:     Porpoise (1)
+
+
+CORPORATION RANKINGS (by sightings)
+================================================================================
+
+1. [CORP] HIGH SEC MINING CORP
+   Sightings:      2
+   Unique Pilots:  2
+   Corp Size:      1161 total members
+   Top Systems:    Jita (2)
+   Ships Seen:     Mackinaw (1), Rattlesnake (1)
+
+2. [CORP] Hetman's Sky Armada
+   Alliance:       UA Fleets
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Size:      8 total members
+   Top Systems:    Jita (1)
+   Ships Seen:     Orthrus (1)
+
+3. [CORP] Razor Elite Manufacturing
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Size:      3 total members
+   Top Systems:    Jita (1)
+   Ships Seen:     Charon (1)
+
+4. [CORP] Emperor's Medical Corporation
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Size:      1076 total members
+   Top Systems:    Jita (1)
+   Ships Seen:     Machariel (1)
+
+5. [CORP] Baldar Industries
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Size:      3 total members
+   Top Systems:    Jita (1)
+   Ships Seen:     Orca (1)
+
+6. [CORP] HALO - United Nations Space Command
+   Alliance:       Absolute Glory
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Size:      7595 total members
+   Top Systems:    Jita (1)
+   Ships Seen:     Dominix (1)
+
+7. [CORP] Big Strong
+   Alliance:       Hisec Miners
+   Sightings:      1
+   Unique Pilots:  1
+   Corp Size:      199 total members
+   Top Systems:    Jita (1)
+   Ships Seen:     Porpoise (1)
+
+
+================================================================================
+END OF REPORT
+================================================================================
